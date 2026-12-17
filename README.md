@@ -31,6 +31,7 @@
     <summary><h3>Workshops<h3></summary>
     <li><a href = https://lemieux-lab.github.io/LabMeetings-Nicolas/Workshops/Julia_Packages/julia_pkg_workshop.html> Julia Packages</a></li>
     <li><a href = https://lemieux-lab.github.io/LabMeetings-Nicolas/Workshops/Precompiling/julia_precompiler_workshop.html> Julia Precompilation</a></li>
+    <li><a href = https://lemieux-lab.github.io/LabMeetings-Nicolas/Workshops/AZERTY_vs_QWERTY/azerty_workshop.html> AZERTY Is Superior</a></li>
 </details>
 
 #### Main project repo: https://github.com/lemieux-lab/NeoKCT

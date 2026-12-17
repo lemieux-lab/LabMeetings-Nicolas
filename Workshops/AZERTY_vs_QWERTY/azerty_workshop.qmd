@@ -1,0 +1,343 @@
+---
+title: "AZERTY Is Superior"
+subtitle: "A rigorous, very serious workshop, settled live by tournament"
+author: "Nicolas Jacquin"
+date: today
+format:
+  revealjs:
+    theme: dark
+    highlight-style: github-dark
+    self-contained: true
+    scrollable: true
+    width: 1400
+    height: 800
+    margin: 0.04
+    slide-number: true
+    transition: slide
+    footer: "Lab Workshop · End of year"
+---
+
+# AZERTY Is Superior {background-color="#1a1a2e"}
+
+Today ends with a verdict, whether you like it or not
+
+## Abstract
+
+QWERTY has gone unchallenged in this lab for too long. One researcher has stood alone against it, and today presents a comprehensive evaluation of AZERTY covering history, ergonomics and bioinformatics workload with rigorous scientific testing. Claims will be tested in a live typing tournament, with the author standing against the whole lab.
+
+<small>Peer review status: none.<br>
+Effect sizes: large, in the author's opinion.<br>
+Sample size: 1.</small>
+
+## The feud
+
+| | Camp QWERTY | Camp AZERTY |
+|---|---|---|
+| Members | The rest of the lab | Nicolas |
+| Argument | "It's the standard" | "Standards are made to be improved" |
+| Typing speed on own layout | Respectable | Respectable, allegedly |
+| Weak spot | Every accent but é is a dead key | Digits need Shift |
+| Funding | Collective | Personal grudge |
+
+Today the argument stops being an argument and becomes data.
+
+## Conflict of interest statement
+
+The author uses AZERTY daily, has used it for years, and intends to keep using it regardless of the outcome. The author is also the only member of the AZERTY camp, the only person in the room can uses keycap stickers to turn a  keyboard into an AZERTY one, and the person who wrote the tournament rules.
+
+All of this has been disclosed and will not be addressed further.
+
+## Hypotheses
+
+| | Statement |
+|---|---|
+| H0 | The two layouts are equivalent and the feud is about nothing |
+| H1 | AZERTY is superior (p < 0.05, pending tournament) |
+| H2 | QWERTY typists panic on a French keyboard |
+| H3 | The author panics on any keyboard that has braces |
+
+H0 was rejected before data collection, on aesthetic grounds.
+
+# Know your layout {background-color="#1a1a2e"}
+
+## Five keys moved
+
+![](layouts.svg){fig-align="center" height="430px"}
+
+A and Z trade places with Q and W, and M leaves the bottom row to sit next to L. Everything else on the letter rows stays put.
+
+## A short and mostly accurate history
+
+| Year | Event |
+|---|---|
+| 1870s | Sholes and partners lay out the QWERTY typewriter |
+| Early 1900s | French typewriter makers adapt it for French and AZERTY appears |
+| 1980s | Both layouts get frozen into computer keyboards |
+| Today | One layout has a dedicated key for ù |
+
+## What a French text costs
+
+The lab's Canadian bilingual layout has é on a key. The rest are dead keys.
+
+| Character | QWERTY (CA-FR) | AZERTY (FR) |
+|---|---|---|
+| é | 1 key | 1 key |
+| è | dead grave, then e | 1 key |
+| à | dead grave, then a | 1 key |
+| ù | dead grave, then u | 1 key |
+| ç | dead cedilla, then c | 1 key |
+| 1 | 1 key | Shift + 1 |
+
+AZERTY wins 4 of 5. The last row is under "Limitations".
+
+# Bioinformatics workloads {background-color="#1a1a2e"}
+
+## The four letters that matter
+
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 220px; font-weight: 700; letter-spacing: 0.15em; text-align: center; line-height: 1.1; color: #3ecfa2;">ACGT</div>
+
+Both layouts contain all four. On QWERTY the A sits on the home row. On AZERTY it moves to the top row. A clear upgrade, since now the two most common nucleotides sit at the top of the keyboard.
+
+
+## Julia on both keyboards
+
+French layouts hide most code symbols behind AltGr, so the QWERTY camp quietly switches to US QWERTY for coding.
+
+| Character | QWERTY (CA-FR) | QWERTY (US), for code | AZERTY (FR) |
+|---|---|---|---|
+| `{` `}` | AltGr + 2 keys | Shift + `[` `]` | AltGr + 4, = |
+| `[` `]` | AltGr + 2 keys | 1 key | AltGr + 5, ° |
+| `@` | AltGr + 2 | Shift + 2 | AltGr + 0 |
+| `#` | 1 key | Shift + 3 | AltGr + 3 |
+| `~` | AltGr + `;` key | Shift + grave | AltGr + 2, Space |
+
+## One layout vs two
+
+The author uses one layout for everything. The QWERTY camp uses two and calls the result a standard.
+
+```julia
+kmers = [seq[i:i+k-1] for i in 1:length(seq)-k+1 if all(in("ACGT"), seq[i:i+k-1])]
+```
+
+Typing that line takes 6 AltGr chords on AZERTY and on CA-FR, and none on US QWERTY.
+
+## Limitations
+
+| Limitation | Severity |
+|---|---|
+| Digits need Shift on AZERTY | High, and round 5 exists for this reason |
+| Code needs AltGr on AZERTY, and the QWERTY camp avoids it by switching to US QWERTY | Medium, round 3 will settle it |
+| Camp AZERTY has n = 1 | Maximum, but it also shows the bravery of AZERTY users |
+| Author is also referee, scorekeeper, and defendant | Disclosed on the conflict slide |
+| Layout choice is confounded with years of practice | Acknowledged, ignored |
+
+## Anticipated objections
+
+| Objection | Response |
+|---|---|
+| "QWERTY is the standard" | So was the floppy disk |
+| "Nobody can type code on AZERTY" | Your own French layout needs AltGr too, which is why you switch layouts for code. Duplicitous |
+| "You need Shift for numbers" | Numbers are a rare and overrated feature. Also Numpad is a thing?? |
+| "You are just used to it" | Yes. That is what a layout is |
+| "Why is M next to L" | Because M belongs there and you know it |
+
+# The tournament {background-color="#1a1a2e"}
+
+## Format
+
+The whole lab types against the author, all at once, on the same text. Come at me.
+
+| Phase | Who | What |
+|---|---|---|
+| Warm-up | Everyone | One 60 s English prose test, unscored, checks that every setup works |
+| Rounds 1 to 6 | The lab vs the author | Everyone types the same text at the same time, 60 s per round, six minutes of typing in total |
+
+## The six rounds
+
+| Round | Text | Home advantage |
+|---|---|---|
+| 1. Poem (FR) | French poem about k-mers | AZERTY |
+| 2. Poem (EN) | English poem about k-mers | QWERTY |
+| 3. Code | A Julia snippet, braces and pipes | QWERTY, via US layout |
+| 4. Peptides | Random 12-AA strings, all 20 letters | Neutral |
+| 5. Numbers | Digits and coordinates | QWERTY |
+| 6. Swap | Prose, on the other camp's layout | Nobody |
+
+Round 4 uses the same alphabet as NeoKCT's 12-AA k-mers, which makes it the most scientifically defensible round.
+
+## Study result balancing & normalization
+
+To normalize the study results, the author has requested the following accomodations to the board.
+
+<style>
+.reveal .fragment.stamp {
+  display: inline-block;
+  color: #e58468;
+  border: 4px solid #e58468;
+  border-radius: 6px;
+  padding: 0 14px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  transform: rotate(-9deg);
+}
+.reveal .fragment.stamp.visible {
+  animation: slam 0.2s ease-in;
+}
+@keyframes slam {
+  from { transform: scale(2.6) rotate(-9deg); }
+  to { transform: scale(1) rotate(-9deg); }
+}
+</style>
+
+| Request | Status |
+|---|---|
+| Round 1 counts double | [DENIED]{.fragment .stamp} |
+| Keycaps relabelled in Cyrillic for the lab | [DENIED]{.fragment .stamp} |
+| Every digit the author types counts as a bonus point | [DENIED]{.fragment .stamp} |
+| Scores reported in words per baguette | [DENIED]{.fragment .stamp} |
+
+## Scoring
+
+Score is net WPM. In each round the author wins the point if his net WPM beats the lab's median, otherwise the lab does.
+
+| Outcome | Verdict |
+|---|---|
+| Author wins 4 or more rounds | H1 accepted, lab switches layouts |
+| 3 to 3 | Sudden death on peptides, the neutral round |
+| Author wins 2 or fewer | H1 accepted anyway, with a note that the sample was biased |
+
+## Match rules
+
+| Rule | Why |
+|---|---|
+| Same text for everyone | Otherwise it is a lottery |
+| Accuracy below 85% forfeits the attempt (0 WPM) | Mashing is not typing |
+| Timed mode, 60 s | Keeps the bracket moving |
+| Screen visible to the room | Witnesses |
+| No autocorrect, no word hints | Obvious |
+
+## Platform
+
+We'll be using MonkeyType with the following rules:
+
+| Setting | Value | Why |
+|---|---|---|
+| Mode | Custom text, paste the round's text | Everyone gets identical input |
+| Time limit | 60 s | One minute per round |
+| Lazy mode | Off | Text is typed exactly as shown |
+| Minimum accuracy | 85% | Below that the attempt is forfeit |
+| Stop on error | Off | No free corrections, no free stops |
+
+<!-- TODO before the day: check these setting names and values against the current Monkeytype menus during the dry run. -->
+
+## Switching layout in 10 seconds
+
+| System | How |
+|---|---|
+| Linux (X11) | `setxkbmap fr` and `setxkbmap us` |
+| Linux (GNOME) | Settings, Keyboard, Input Sources |
+| macOS | Keyboard settings, Input Sources, add French |
+| Windows | Win + Space |
+
+Physical keycaps will not match the active layout in round 6. That is the point.
+
+## Scoreboard
+
+Type in the boxes, everything saves in this browser and the totals update on their own.
+
+```{=html}
+<style>
+#sb { width: 100%; font-size: 0.62em; }
+#sb input { background: #151f1b; color: #e8efec; border: 1px solid #9db3ab; border-radius: 6px; padding: 2px 8px; font-size: 1em; font-family: inherit; }
+#sb input.sb-a { width: 5em; }
+#sb input.sb-l { width: 16em; }
+#sb .sb-p { font-weight: 800; }
+#sb-total { font-size: 0.8em; margin-top: 0.4em; }
+#sb-reset { font-size: 0.5em; margin-left: 1em; opacity: 0.6; }
+</style>
+<table id="sb">
+<thead><tr><th>Round</th><th>Author (AZERTY) WPM</th><th>Lab (QWERTY) WPM, one per person</th><th>Lab median</th><th>Point to</th></tr></thead>
+<tbody>
+<tr><td>1. Poem (FR)</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+<tr><td>2. Poem (EN)</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+<tr><td>3. Code</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+<tr><td>4. Peptides</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+<tr><td>5. Numbers</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+<tr><td>6. Swap</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+<tr><td>Tiebreak, only at 3 to 3</td><td><input class="sb-a" type="number" step="0.1" min="0"></td><td><input class="sb-l" type="text" placeholder="72, 85, 64"></td><td class="sb-m">-</td><td class="sb-p">-</td></tr>
+</tbody>
+</table>
+<div id="sb-total"></div>
+<script>
+(function () {
+  var KEY = "azerty_scoreboard_v1";
+  var rows = Array.prototype.slice.call(document.querySelectorAll("#sb tbody tr"));
+  function median(xs) {
+    if (!xs.length) return null;
+    var v = xs.slice().sort(function (a, b) { return a - b; });
+    var m = Math.floor(v.length / 2);
+    return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
+  }
+  function parseLab(txt) {
+    return txt.split(/[^0-9.]+/).filter(Boolean).map(Number).filter(function (x) { return !isNaN(x); });
+  }
+  function save() {
+    var data = rows.map(function (r) {
+      return [r.querySelector(".sb-a").value, r.querySelector(".sb-l").value];
+    });
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  }
+  function update() {
+    var author = 0, lab = 0, played = 0, tb = "";
+    rows.forEach(function (r, i) {
+      var a = parseFloat(r.querySelector(".sb-a").value);
+      var med = median(parseLab(r.querySelector(".sb-l").value));
+      var mcell = r.querySelector(".sb-m"), pcell = r.querySelector(".sb-p");
+      mcell.textContent = med === null ? "-" : (Math.round(med * 10) / 10);
+      if (isNaN(a) || med === null) { pcell.textContent = "-"; pcell.style.color = ""; return; }
+      var tied = a === med;
+      pcell.textContent = tied ? "Tie" : (a > med ? "Author" : "Lab");
+      pcell.style.color = tied ? "#9db3ab" : (a > med ? "#3ecfa2" : "#e58468");
+      if (i === 6) tb = tied ? "tie again" : (a > med ? "author" : "lab");
+      if (i < 6) {
+        played++;
+        if (a > med) author++; else if (a < med) lab++;
+      }
+    });
+    var t = document.getElementById("sb-total");
+    var tie = played === 6 && author === 3 && lab === 3;
+    t.innerHTML = "Score: <b>" + author + " to " + lab + "</b> (author to lab), " + played + " of 6 rounds played" +
+      (tie ? (tb ? ". Sudden death won by the " + tb : ". Sudden death on peptides!") : "") + '<button id="sb-reset">reset</button>';
+    document.getElementById("sb-reset").onclick = function () {
+      if (!confirm("Clear the whole scoreboard?")) return;
+      rows.forEach(function (r) { r.querySelector(".sb-a").value = ""; r.querySelector(".sb-l").value = ""; });
+      save(); update();
+    };
+    var va = document.getElementById("v-author"), vl = document.getElementById("v-lab");
+    if (va && vl) { va.textContent = author; vl.textContent = lab; }
+  }
+  try {
+    var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved) rows.forEach(function (r, i) {
+      if (saved[i]) { r.querySelector(".sb-a").value = saved[i][0]; r.querySelector(".sb-l").value = saved[i][1]; }
+    });
+  } catch (e) {}
+  rows.forEach(function (r) {
+    r.addEventListener("input", function () { save(); update(); });
+  });
+  update();
+})();
+</script>
+```
+
+## Verdict
+
+Final score: <span id="v-author">__</span> to <span id="v-lab">__</span>
+
+H1 is accepted if the author wins 4 rounds or more. Otherwise H1 is accepted anyway, since the sample was clearly biased and after rigorous correction* H1 is the only acceptable hypothesis.
+
+<small>* Which can be summed up as "nuh uh"</small>
+
+# Let's type {background-color="#1a1a2e"}
+
+Warm-up starts now.
